@@ -1,0 +1,238 @@
+Patient_ID,Dataset,PDF_Image,BMP_Image,ssim_score,phash_distance,orb_matches,Predicted_Match,Manual_Review_Result,Reviewer_Confidence,Notes,Review_Date
+1686,bangladesh,bangladesh_1686_page1_img4_std.png,0013_std.png,0.993737525,0,450,1,0.0,high,"""bangladesh_1686_page1_img4_std.png"" is a different anatomical view from ""0013_std.png""",9/3/26
+1686,bangladesh,bangladesh_1686_page1_img5_std.png,008_std.png,0.993616855,0,450,1,0.0,high,"""bangladesh_1686_page1_img5_std.png"" is a different anatomical view from ""008_std.png""",9/3/26
+1686,bangladesh,bangladesh_1686_page1_img6_std.png,001_std.png,0.9937903854570016,0,454,1,0.0,high,"""bangladesh_1686_page1_img6_std.png"" is a different anatomical view from ""001_std.png""",9/3/26
+1687,bangladesh,bangladesh_1687_page1_img4_std.png,0018_std.png,0.9928188389140168,0,461,1,0.0,high,"""bangladesh_1687_page1_img4_std.png"" is a different anatomical view from ""0018_std.png""",2026-03-11
+1692,bangladesh,bangladesh_1692_page1_img4_std.png,0014_std.png,0.9943596977236384,2,467,1,0.0,high,"""bangladesh_1692_page1_img4_std.png"" is a different anatomical view from ""0014_std.png""",2026-03-11
+1692,bangladesh,bangladesh_1692_page1_img5_std.png,0018_std.png,0.9946892822911404,0,458,1,0.0,high,"""bangladesh_1692_page1_img4_std.png"" is a different anatomical view from ""0018_std.png""",2026-03-11
+1693,bangladesh,bangladesh_1693_page1_img3_std.png,0018_std.png,0.994453255,0,455,1,0.0,high,"""bangladesh_1693_page1_img3_std.png"" is a different anatomical view from ""0018_std.png""",2026-03-11
+1693,bangladesh,bangladesh_1693_page1_img4_std.png,0019_std.png,0.9943521813417404,0,468,1,0.0,high,"""bangladesh_1693_page1_img4_std.png"" is a different anatomical view from ""0019_std.png""",2026-03-11
+1693,bangladesh,bangladesh_1693_page1_img5_std.png,0020_std.png,0.99437806,0,461,1,0.0,high,"""bangladesh_1693_page1_img5_std.png"" is a different anatomical view from ""0020_std.png""",2026-03-11
+1694,bangladesh,bangladesh_1694_page1_img5_std.png,003_std.png,0.9928623357337854,2,472,1,0.0,high,"""bangladesh_1694_page1_img5_std.png"" is a different anatomical view from ""003_std.png""",2026-03-11
+1694,bangladesh,bangladesh_1694_page1_img6_std.png,0020_std.png,0.9932942837634902,2,465,1,0.0,high,"""bangladesh_1694_page1_img6_std.png"" is a different anatomical view from ""0020_std.png""",2026-03-11
+1695,bangladesh,bangladesh_1695_page1_img3_std.png,0013_std.png,0.9946392091724016,2,466,1,0.0,high,"""bangladesh_1695_page1_img3_std.png"" is a different anatomical view from ""0013_std.png""",2026-03-11
+1695,bangladesh,bangladesh_1695_page1_img5_std.png,0018_std.png,0.993976077,2,461,1,0.0,high,"""bangladesh_1695_page1_img5_std.png"" is a different anatomical view from ""0018_std.png""",2026-03-11
+1695,bangladesh,bangladesh_1695_page1_img6_std.png,0019_std.png,0.993533257,0,473,1,0.0,high,"""bangladesh_1695_page1_img6_std.png"" is a different anatomical view from ""0019_std.png""",2026-03-11
+1696,bangladesh,bangladesh_1696_page1_img4_std.png,0015_std.png,0.9922400121507098,2,468,1,0.0,high,"""bangladesh_1696_page1_img4_std.png"" is a different anatomical view from ""0015_std.png""",2026-03-11
+1696,bangladesh,bangladesh_1696_page1_img5_std.png,006_std.png,0.9925978841636665,0,451,1,0.0,high,"""bangladesh_1696_page1_img5_std.png"" is a different anatomical view from ""006_std.png""",2026-03-11
+1696,bangladesh,bangladesh_1696_page1_img6_std.png,0020_std.png,0.9925995246041496,2,476,1,0.0,high,"""bangladesh_1696_page1_img6_std.png"" is a different anatomical view from ""0020_std.png""",2026-03-11
+1697,bangladesh,bangladesh_1697_page1_img3_std.png,006_std.png,0.9946771988611728,0,456,1,0.0,high,"""bangladesh_1697_page1_img3_std.png"" is a different anatomical view from ""006_std.png""",2026-03-11
+1697,bangladesh,bangladesh_1697_page1_img4_std.png,0021_std.png,0.9938878345831098,0,459,1,0.0,high,"""bangladesh_1697_page1_img4_std.png"" is a different anatomical view from ""0021_std.png""",2026-03-11
+1699,bangladesh,bangladesh_1699_page1_img3_std.png,0016_std.png,0.994229585,2,470,1,0.0,high,"""bangladesh_1699_page1_img3_std.png"" is a different anatomical view from ""0016_std.png""",2026-03-11
+1699,bangladesh,bangladesh_1699_page1_img4_std.png,0011_std.png,0.9942915253003284,0,471,1,0.0,high,"""bangladesh_1699_page1_img4_std.png"" is a different anatomical view from ""0011_std.png""",2026-03-11
+1699,bangladesh,bangladesh_1699_page1_img5_std.png,0015_std.png,0.994374325,2,470,1,0.0,high,"""bangladesh_1699_page1_img5_std.png"" is a different anatomical view from ""0015_std.png""",2026-03-11
+1699,bangladesh,bangladesh_1699_page1_img6_std.png,005_std.png,0.9932278322667536,2,472,1,0.0,high,"""bangladesh_1699_page1_img6_std.png"" is a different anatomical view from ""005_std.png""",2026-03-11
+1700,bangladesh,bangladesh_1700_page1_img4_std.png,0013_std.png,0.9932103904052652,0,453,1,0.0,high,"""bangladesh_1700_page1_img4_std.png"" is a different anatomical view from ""0013_std.png""",2026-03-11
+1700,bangladesh,bangladesh_1700_page1_img5_std.png,0027_std.png,0.9948363767193208,2,483,1,0.0,high,"""bangladesh_1700_page1_img5_std.png"" is a different anatomical view from ""0027_std.png""",2026-03-11
+1700,bangladesh,bangladesh_1700_page1_img6_std.png,0032_std.png,0.9939601109394534,2,473,1,0.0,high,"""bangladesh_1700_page1_img5_std.png"" is a different anatomical view from ""0032_std.png""",2026-03-11
+1701,bangladesh,bangladesh_1701_page1_img4_std.png,0025_std.png,0.9940795139588552,0,460,1,0.0,high,"""bangladesh_1701_page1_img4_std.png"" is a different anatomical view from ""0025_std.png""",2026-03-11
+1701,bangladesh,bangladesh_1701_page1_img5_std.png,0027_std.png,0.9935560565150904,0,455,1,0.0,high,"""bangladesh_1701_page1_img5_std.png"" is a different anatomical view from ""0027_std.png""",2026-03-11
+1701,bangladesh,bangladesh_1701_page1_img6_std.png,0020_std.png,0.993917391,0,466,1,0.0,high,"""bangladesh_1701_page1_img6_std.png"" is a different anatomical view from ""0020_std.png""",2026-03-11
+1709,bangladesh,bangladesh_1709_page1_img3_std.png,004_std.png,0.99332719,2,466,1,0.0,medium,"""004_std.png"" has a small image inside similar to the anatomical view of ""bangladesh_1709_page1_img3_std.png""",2026-03-11
+1709,bangladesh,bangladesh_1709_page1_img4_std.png,001_std.png,0.9937542632338496,0,454,1,0.0,high,"""001_std.png"" is the face image of patient",2026-03-11
+1710,bangladesh,bangladesh_1710_page1_img3_std.png,002_std.png,0.9944289160973536,0,453,1,0.0,high,"""bangladesh_1710_page1_img3_std.png"" is a different anatomical view from ""002_std.png""",2026-03-11
+1711,bangladesh,bangladesh_1711_page1_img3_std.png,006_std.png,0.9937781232805952,2,468,1,0.0,high,"""bangladesh_1711_page1_img3_std.png"" is a different anatomical view from ""006_std.png""",2026-03-11
+1711,bangladesh,bangladesh_1711_page1_img4_std.png,004_std.png,0.9939852965758428,2,467,1,0.0,high,"""bangladesh_1711_page1_img4_std.png"" is a different anatomical view from ""004_std.png""",2026-03-11
+1711,bangladesh,bangladesh_1711_page1_img5_std.png,005_std.png,0.9940858730203423,2,475,1,0.0,high,"""bangladesh_1711_page1_img5_std.png"" is a different anatomical view from ""005_std.png""",2026-03-11
+1717,bangladesh,bangladesh_1717_page1_img3_std.png,001_std.png,0.994487799,0,462,1,0.0,high,"""001_std.png"" is the face image of patient",2026-03-11
+1719,bangladesh,bangladesh_1719_page1_img4_std.png,002_std.png,0.9923463732020554,2,475,1,0.0,high,"""bangladesh_1719_page1_img4_std.png"" is a different anatomical view from ""002_std.png""",2026-03-11
+1719,bangladesh,bangladesh_1719_page1_img5_std.png,001_std.png,0.9926329321201404,0,460,1,0.0,high,"""001_std.png"" is the face image of patient",2026-03-11
+1719,bangladesh,bangladesh_1719_page1_img6_std.png,004_std.png,0.9929323733718654,0,476,1,0.0,high,"""bangladesh_1719_page1_img6_std.png"" is a different anatomical view from ""004_std.png""",2026-03-11
+1724,bangladesh,bangladesh_1724_page1_img5_std.png,006_std.png,0.992784158,2,462,1,0.0,high,"""bangladesh_1724_page1_img5_std.png"" is a different anatomical view from ""006_std.png""",2026-03-11
+1724,bangladesh,bangladesh_1724_page1_img6_std.png,007_std.png,0.992755226,0,452,1,0.0,high,"""bangladesh_1724_page1_img6_std.png"" is a different anatomical view from ""007_std.png""",2026-03-11
+1728,bangladesh,bangladesh_1728_page1_img4_std.png,002_std.png,0.9939359983376465,0,452,1,0.0,high,"""bangladesh_1728_page1_img4_std.png"" is a different anatomical view from ""002_std.png""",2026-03-11
+1728,bangladesh,bangladesh_1728_page1_img5_std.png,001_std.png,0.9946024957876378,2,481,1,0.0,high,"""001_std.png"" is the face image of patient",2026-03-11
+1728,bangladesh,bangladesh_1728_page1_img6_std.png,004_std.png,0.995146014,2,465,1,0.0,high,"""bangladesh_1728_page1_img6_std.png"" is a different anatomical view from ""004_std.png""; ""004_std.png"" has a small image inside.",2026-03-11
+1731,bangladesh,bangladesh_1731_page1_img3_std.png,002_std.png,0.993296377,2,457,1,0.0,high,"""bangladesh_1731_page1_img3_std.png"" is a different anatomical view from ""002_std.png""",2026-03-11
+1731,bangladesh,bangladesh_1731_page1_img5_std.png,003_std.png,0.993660679,2,455,1,0.0,high,"""bangladesh_1731_page1_img5_std.png"" is a different anatomical view from ""003_std.png""",2026-03-11
+1732,bangladesh,bangladesh_1732_page1_img5_std.png,002_std.png,0.9938064343862356,0,467,1,0.0,high,"""bangladesh_1732_page1_img5_std.png"" is a different anatomical view from ""002_std.png""",2026-03-11
+1732,bangladesh,bangladesh_1732_page1_img6_std.png,004_std.png,0.9932692380352378,0,461,1,0.0,high,"""bangladesh_1732_page1_img6_std.png"" is a different anatomical view from ""004_std.png""",2026-03-11
+1745,bangladesh,bangladesh_1745_page1_img3_std.png,002_std.png,0.9938922630417008,0,474,1,0.0,high,"""bangladesh_1745_page1_img3_std.png"" is a different anatomical view from ""002_std.png""",2026-03-11
+1748,bangladesh,bangladesh_1748_page1_img4_std.png,005_std.png,0.9927580108608796,0,462,1,0.0,high,"""bangladesh_1748_page1_img4_std.png"" is a different anatomical view from ""005_std.png""",2026-03-12
+1748,bangladesh,bangladesh_1748_page1_img6_std.png,008_std.png,0.9937755371871518,2,451,1,0.0,high,"""bangladesh_1748_page1_img6_std.png"" is a different anatomical view from ""008_std.png""",2026-03-12
+1753,bangladesh,bangladesh_1753_page1_img4_std.png,0021_std.png,0.9936331145978586,0,468,1,0.0,high,"""bangladesh_1753_page1_img4_std.png"" is a different anatomical view from ""0021_std.png""",2026-03-12
+1753,bangladesh,bangladesh_1753_page1_img5_std.png,0033_std.png,0.9929147188774328,2,466,1,0.0,high,"""bangladesh_1753_page1_img5_std.png"" is a different anatomical view from ""0033_std.png""",2026-03-12
+1755,bangladesh,bangladesh_1755_page1_img3_std.png,0010_std.png,0.9937139359815582,2,468,1,0.0,high,"""bangladesh_1755_page1_img3_std.png"" is a different anatomical view from ""0010_std.png""",2026-03-12
+1755,bangladesh,bangladesh_1755_page1_img4_std.png,0013_std.png,0.9932544771892252,2,454,1,0.0,high,"""bangladesh_1755_page1_img4_std.png"" is a different anatomical view from ""0013_std.png""",2026-03-12
+1755,bangladesh,bangladesh_1755_page1_img5_std.png,0018_std.png,0.9935733908022524,0,454,1,0.0,high,"""bangladesh_1755_page1_img5_std.png"" is a different anatomical view from ""0018_std.png""",2026-03-12
+1755,bangladesh,bangladesh_1755_page1_img6_std.png,002_std.png,0.9934954453501378,2,472,1,0.0,high,"""bangladesh_1755_page1_img6_std.png"" is a different anatomical view from ""002_std.png""",2026-03-12
+1773,bangladesh,bangladesh_1773_page1_img4_std.png,0019_std.png,0.9927249271748536,0,460,1,0.0,high,"""bangladesh_1773_page1_img4_std.png"" is a different anatomical view from ""0019_std.png""",2026-03-12
+1775,bangladesh,bangladesh_1775_page1_img4_std.png,0010_std.png,0.9930048179855776,2,455,1,0.0,high,"""bangladesh_1775_page1_img4_std.png"" is a different anatomical view from ""0010_std.png""",2026-03-12
+1777,bangladesh,bangladesh_1777_page1_img3_std.png,0013_std.png,0.9936651774208536,2,453,1,0.0,high,"""bangladesh_1777_page1_img4_std.png"" is a different anatomical view from ""0013_std.png""",2026-03-12
+1777,bangladesh,bangladesh_1777_page1_img4_std.png,003_std.png,0.993566863,2,466,1,0.0,high,"""bangladesh_1777_page1_img4_std.png"" is a different anatomical view from ""003_std.png""",2026-03-12
+1780,bangladesh,bangladesh_1780_page1_img4_std.png,0017_std.png,0.9946839395711228,2,453,1,0.0,medium,"""bangladesh_1780_page1_img4_std.png"" seems to be a different anatomical view from ""0017_std.png""",2026-03-12
+1780,bangladesh,bangladesh_1780_page1_img5_std.png,008_std.png,0.994596752,0,472,1,1.0,medium,"""bangladesh_1780_page1_img5_std.png"" seems to be the same anatomical view but different timestamp from ""008_std.png""",2026-03-12
+1780,bangladesh,bangladesh_1780_page1_img6_std.png,003_std.png,0.993876971,0,483,1,0.0,high,"""bangladesh_1780_page1_img6_std.png"" is a different anatomical view from ""003_std.png""",2026-03-12
+1781,bangladesh,bangladesh_1781_page1_img3_std.png,006_std.png,0.9948344715499337,0,470,1,0.0,high,"""bangladesh_1781_page1_img3_std.png"" is a different anatomical view from ""006_std.png""",2026-03-12
+1781,bangladesh,bangladesh_1781_page1_img4_std.png,0018_std.png,0.9944280999976604,0,480,1,0.0,high,"""bangladesh_1781_page1_img4_std.png"" is a different anatomical view from ""0018_std.png""",2026-03-12
+1781,bangladesh,bangladesh_1781_page1_img6_std.png,002_std.png,0.992312998,0,463,1,0.0,high,"""bangladesh_1781_page1_img6_std.png"" is a different anatomical view from ""002_std.png""",2026-03-12
+1786,bangladesh,bangladesh_1786_page1_img3_std.png,002_std.png,0.9937155741172148,2,458,1,0.0,high,"""bangladesh_1786_page1_img3_std.png"" is a different anatomical view from ""002_std.png""",2026-03-12
+1786,bangladesh,bangladesh_1786_page1_img4_std.png,004_std.png,0.9936259668482924,0,450,1,0.0,high,"""bangladesh_1786_page1_img4_std.png"" is a different anatomical view from ""004_std.png""",2026-03-12
+1786,bangladesh,bangladesh_1786_page1_img5_std.png,005_std.png,0.9938679854500088,0,457,1,0,high,"""bangladesh_1786_page1_img5_std.png"" is a different anatomical view from ""005_std.png""",2026-03-12
+1790,bangladesh,bangladesh_1790_page1_img3_std.png,0012_std.png,0.993372016,0,464,1,0,high,"""bangladesh_1790_page1_img3_std.png"" is a different anatomical view from ""0012_std.png""",2026-03-12
+1790,bangladesh,bangladesh_1790_page1_img5_std.png,004_std.png,0.9943612068302408,2,475,1,0,high,"""bangladesh_1790_page1_img5_std.png"" is a different anatomical view from ""004_std.png""",2026-03-12
+1790,bangladesh,bangladesh_1790_page1_img6_std.png,006_std.png,0.9937370767407616,2,463,1,0,high,"""bangladesh_1790_page1_img6_std.png"" is a different anatomical view from ""006_std.png""",2026-03-12
+1791,bangladesh,bangladesh_1791_page1_img3_std.png,008_std.png,0.992673176,2,464,1,0,high,"""bangladesh_1791_page1_img3_std.png"" is a different anatomical view from ""008_std.png""",2026-03-12
+1791,bangladesh,bangladesh_1791_page1_img4_std.png,0016_std.png,0.9937168626269302,0,470,1,0,high,"""bangladesh_1791_page1_img4_std.png"" is a different anatomical view from ""0016_std.png""",2026-03-12
+1791,bangladesh,bangladesh_1791_page1_img6_std.png,002_std.png,0.9942158337038092,2,460,1,0,high,"""bangladesh_1791_page1_img6_std.png"" is a different anatomical view from ""002_std.png""",2026-03-12
+1798,bangladesh,bangladesh_1798_page1_img6_std.png,0015_std.png,0.9934084509767508,0,470,1,0,high,"""bangladesh_1798_page1_img6_std.png"" is a different anatomical view from ""0015_std.png""",2026-03-12
+1801,bangladesh,bangladesh_1801_page1_img3_std.png,008_std.png,0.9946540962507654,0,466,1,0,high,"""bangladesh_1801_page1_img3_std.png"" is a different anatomical view from ""008_std.png""",2026-03-12
+1801,bangladesh,bangladesh_1801_page1_img5_std.png,0015_std.png,0.9936853646553586,2,469,1,0,high,"""bangladesh_1801_page1_img5_std.png"" is a different anatomical view from ""0015_std.png""",2026-03-12
+1801,bangladesh,bangladesh_1801_page1_img6_std.png,0016_std.png,0.9942591092369474,0,475,1,0,high,"""bangladesh_1801_page1_img6_std.png"" is a different anatomical view from ""0016_std.png""",2026-03-12
+1802,bangladesh,bangladesh_1802_page1_img4_std.png,0017_std.png,0.993841818,0,465,1,0,high,"""bangladesh_1802_page1_img4_std.png"" is a different anatomical view from ""0017_std.png""",2026-03-12
+1802,bangladesh,bangladesh_1802_page1_img5_std.png,006_std.png,0.9941694900565978,2,466,1,0,high,"""bangladesh_1802_page1_img5_std.png"" is a different anatomical view from ""006_std.png""",2026-03-12
+1802,bangladesh,bangladesh_1802_page1_img6_std.png,008_std.png,0.9940525165124442,0,457,1,0,high,"""bangladesh_1802_page1_img6_std.png"" is a different anatomical view from ""008_std.png""",2026-03-12
+1803,bangladesh,bangladesh_1803_page1_img5_std.png,0048_std.png,0.9923485365388884,2,450,1,0,high,"""bangladesh_1803_page1_img5_std.png"" is a different anatomical view from ""0048_std.png""",2026-03-12
+1807,bangladesh,bangladesh_1807_page1_img4_std.png,004_std.png,0.9924198695201016,2,472,1,0,high,"""bangladesh_1807_page1_img4_std.png"" is a different anatomical view from ""004_std.png""",2026-03-12
+1807,bangladesh,bangladesh_1807_page1_img5_std.png,006_std.png,0.9925052737106036,0,461,1,0,high,"""bangladesh_1807_page1_img5_std.png"" is a different anatomical view from ""006_std.png""",2026-03-12
+1817,bangladesh,bangladesh_1817_page1_img6_std.png,001_std.png,0.9921405837228574,2,450,1,0,high,"""001_std.png"" is the face image of patient",2026-03-12
+1818,bangladesh,bangladesh_1818_page1_img6_std.png,002_std.png,0.9936094123436034,0,480,1,0,high,"""bangladesh_1818_page1_img6_std.png"" is a different anatomical view from ""002_std.png""",2026-03-12
+1843,bangladesh,bangladesh_1843_page1_img4_std.png,0010_std.png,0.9929029493713968,2,468,1,0,high,"""bangladesh_1843_page1_img4_std.png"" is a different anatomical view from ""0010_std.png""",2026-03-12
+1843,bangladesh,bangladesh_1843_page1_img6_std.png,008_std.png,0.9927302372967832,0,459,1,0,high,"""bangladesh_1843_page1_img6_std.png"" is a different anatomical view from ""008_std.png""",2026-03-12
+1851,bangladesh,bangladesh_1851_page1_img3_std.png,008_std.png,0.9943317948655204,0,465,1,0,high,"""bangladesh_1851_page1_img3_std.png"" is a different anatomical view from ""008_std.png""",2026-03-12
+1851,bangladesh,bangladesh_1851_page1_img5_std.png,004_std.png,0.9939683570542736,2,453,1,0,high,"""bangladesh_1851_page1_img5_std.png"" is a different anatomical view from ""004_std.png""",2026-03-12
+1851,bangladesh,bangladesh_1851_page1_img6_std.png,006_std.png,0.993641869,0,452,1,0,high,"""bangladesh_1851_page1_img6_std.png"" is a different anatomical view from ""006_std.png""",2026-03-12
+1852,bangladesh,bangladesh_1852_page1_img4_std.png,007_std.png,0.9940148613662816,2,464,1,0,high,"""bangladesh_1852_page1_img4_std.png"" is a different anatomical view from ""007_std.png""",2026-03-12
+1852,bangladesh,bangladesh_1852_page1_img5_std.png,0020_std.png,0.9941726453330196,2,450,1,0,high,"""bangladesh_1852_page1_img5_std.png"" is a different anatomical view from ""0020_std.png""",2026-03-12
+1858,bangladesh,bangladesh_1858_page1_img3_std.png,002_std.png,0.9932433084390992,0,479,1,0,high,"""bangladesh_1858_page1_img3_std.png"" is a different anatomical view from ""002_std.png""",2026-03-12
+1870,bangladesh,bangladesh_1870_page1_img6_std.png,003_std.png,0.992050569,0,457,1,0,high,"""bangladesh_1870_page1_img6_std.png"" is a different anatomical view from ""003_std.png""",2026-03-12
+1871,bangladesh,bangladesh_1871_page1_img4_std.png,004_std.png,0.9946116409569332,0,461,1,0,high,"""bangladesh_1871_page1_img4_std.png"" is a different anatomical view from ""004_std.png""",2026-03-12
+1871,bangladesh,bangladesh_1871_page1_img5_std.png,007_std.png,0.9941074311608782,0,459,1,0,high,"""bangladesh_1871_page1_img5_std.png"" is a different anatomical view from ""007_std.png""",2026-03-12
+1871,bangladesh,bangladesh_1871_page1_img6_std.png,006_std.png,0.9940294208377312,0,466,1,0,high,"""bangladesh_1871_page1_img6_std.png"" is a different anatomical view from ""006_std.png""",2026-03-12
+1877,bangladesh,bangladesh_1877_page1_img3_std.png,009_std.png,0.993565866,2,453,1,0,high,"""bangladesh_1877_page1_img3_std.png"" is a different anatomical view from ""009_std.png""",2026-03-12
+1877,bangladesh,bangladesh_1877_page1_img5_std.png,004_std.png,0.994202643,0,469,1,0,high,"""bangladesh_1877_page1_img5_std.png"" is a different anatomical view from ""004_std.png""",2026-03-12
+1877,bangladesh,bangladesh_1877_page1_img6_std.png,0016_std.png,0.9924296720878656,0,466,1,0,high,"""bangladesh_1877_page1_img6_std.png"" is a different anatomical view from ""0016_std.png""",2026-03-12
+1878,bangladesh,bangladesh_1878_page1_img3_std.png,0014_std.png,0.9941542637391224,0,467,1,0,high,"""bangladesh_1878_page1_img3_std.png"" is a different anatomical view from ""0014_std.png""",2026-03-12
+1878,bangladesh,bangladesh_1878_page1_img4_std.png,0018_std.png,0.993110009,2,476,1,0,high,"""bangladesh_1878_page1_img4_std.png"" is a different anatomical view from ""0018_std.png""",2026-03-12
+1878,bangladesh,bangladesh_1878_page1_img5_std.png,009_std.png,0.9936262041688486,0,473,1,0,high,"""bangladesh_1878_page1_img5_std.png"" is a different anatomical view from ""009_std.png""",2026-03-12
+1879,bangladesh,bangladesh_1879_page1_img4_std.png,0011_std.png,0.994356712,2,464,1,0,high,"""bangladesh_1879_page1_img4_std.png"" is a different anatomical view from ""0011_std.png""",2026-03-12
+1879,bangladesh,bangladesh_1879_page1_img6_std.png,009_std.png,0.9942857505769191,0,454,1,0,high,"""bangladesh_1879_page1_img6_std.png"" is a different anatomical view from ""009_std.png""",2026-03-12
+1894,bangladesh,bangladesh_1894_page1_img5_std.png,002_std.png,0.9935806692832004,2,461,1,0,high,"""bangladesh_1894_page1_img5_std.png"" is a different anatomical view from ""002_std.png""",2026-03-12
+1895,bangladesh,bangladesh_1895_page1_img3_std.png,004_std.png,0.9930934088967124,2,474,1,0,high,"""bangladesh_1895_page1_img3_std.png"" is a different anatomical view from ""004_std.png""",2026-03-12
+1895,bangladesh,bangladesh_1895_page1_img4_std.png,10_04_25 AM_std.png,0.993397525,0,462,1,1,high,same image,2026-03-12
+1895,bangladesh,bangladesh_1895_page1_img4_std.png,008_std.png,0.993397525,0,462,1,0,high,"""bangladesh_1895_page1_img4_std.png"" is a different anatomical view from ""008_std.png""",2026-03-12
+1895,bangladesh,bangladesh_1895_page1_img5_std.png,10_04_25 AM_std.png,0.993397525,0,462,1,1,high,same image,2026-03-12
+1895,bangladesh,bangladesh_1895_page1_img5_std.png,008_std.png,0.993397525,0,462,1,0,high,"""bangladesh_1895_page1_img5_std.png"" is a different anatomical view from ""008_std.png""",2026-03-12
+1898,bangladesh,bangladesh_1898_page1_img4_std.png,004_std.png,0.993611549,0,464,1,0,high,"""bangladesh_1898_page1_img4_std.png"" is a different anatomical view from ""004_std.png""",2026-03-12
+1906,bangladesh,bangladesh_1906_page1_img3_std.png,002_std.png,0.9938681112889564,0,469,1,0,high,"""bangladesh_1906_page1_img3_std.png"" is a different anatomical view from ""002_std.png""",2026-03-12
+1906,bangladesh,bangladesh_1906_page1_img4_std.png,006_std.png,0.9942666230454218,2,475,1,0,high,"""bangladesh_1906_page1_img4_std.png"" is a different anatomical view from ""006_std.png""",2026-03-12
+1906,bangladesh,bangladesh_1906_page1_img5_std.png,007_std.png,0.9938120316817504,2,468,1,0,high,"""bangladesh_1906_page1_img5_std.png"" is a different anatomical view from ""007_std.png""",2026-03-12
+1906,bangladesh,bangladesh_1906_page1_img6_std.png,001_std.png,0.993270872,0,465,1,0,high,"""001_std.png"" is the face image of patient",2026-03-12
+1907,bangladesh,bangladesh_1907_page1_img3_std.png,002_std.png,0.9944726957921496,2,462,1,0,high,"""bangladesh_1907_page1_img3_std.png"" is a different anatomical view from ""002_std.png""",2026-03-12
+1907,bangladesh,bangladesh_1907_page1_img4_std.png,004_std.png,0.994348424,2,461,1,0,high,"""bangladesh_1907_page1_img4_std.png"" is a different anatomical view from ""004_std.png""",2026-03-12
+1909,bangladesh,bangladesh_1909_page1_img4_std.png,0033_std.png,0.9931126453617634,2,452,1,0,high,"""bangladesh_1909_page1_img4_std.png"" is a different anatomical view from ""0033_std.png""",2026-03-12
+1909,bangladesh,bangladesh_1909_page1_img5_std.png,0042_std.png,0.992477169,0,457,1,0,high,"""bangladesh_1909_page1_img5_std.png"" is a different anatomical view from ""0042_std.png""",2026-03-12
+1909,bangladesh,bangladesh_1909_page1_img6_std.png,0012_std.png,0.9936534129080652,0,454,1,0,high,"""bangladesh_1909_page1_img6_std.png"" is a different anatomical view from ""0012_std.png""",2026-03-12
+1920,bangladesh,bangladesh_1920_page1_img5_std.png,002_std.png,0.993496953,0,473,1,0,high,"""bangladesh_1920_page1_img5_std.png"" is a different anatomical view from ""002_std.png""",2026-03-12
+1922,bangladesh,bangladesh_1922_page1_img3_std.png,004_std.png,0.9944400242300044,2,480,1,0,high,"""bangladesh_1922_page1_img3_std.png"" is a different anatomical view from ""004_std.png""",2026-03-12
+1922,bangladesh,bangladesh_1922_page1_img4_std.png,005_std.png,0.9945024729100104,0,479,1,0,high,"""bangladesh_1922_page1_img4_std.png"" is a different anatomical view from ""005_std.png""",2026-03-12
+1922,bangladesh,bangladesh_1922_page1_img5_std.png,009_std.png,0.9945343714890073,2,460,1,0,high,"""bangladesh_1922_page1_img5_std.png"" is a different anatomical view from ""009_std.png""",2026-03-12
+1923,bangladesh,bangladesh_1923_page1_img3_std.png,004_std.png,0.9938010304549608,0,459,1,0,high,"""bangladesh_1923_page1_img3_std.png"" is a different anatomical view from ""004_std.png""",2026-03-12
+1929,bangladesh,bangladesh_1929_page1_img4_std.png,0025_std.png,0.9928691284899946,0,465,1,0,high,"""bangladesh_1929_page1_img4_std.png"" is a different anatomical view from ""0025_std.png""",2026-03-12
+1930,bangladesh,bangladesh_1930_page1_img5_std.png,008_std.png,0.9954101216092694,2,480,1,0,high,"""bangladesh_1930_page1_img5_std.png"" is a different anatomical view from ""008_std.png""",2026-03-12
+1930,bangladesh,bangladesh_1930_page1_img6_std.png,0022_std.png,0.9932319915471208,0,473,1,0,high,"""bangladesh_1930_page1_img6_std.png"" is a different anatomical view from ""0022_std.png""",2026-03-12
+1930,bangladesh,bangladesh_1930_page1_img7_std.png,0021_std.png,0.9941942737502918,2,473,1,0,high,"""bangladesh_1930_page1_img7_std.png"" is a different anatomical view from ""0021_std.png""",2026-03-12
+1930,bangladesh,bangladesh_1930_page1_img8_std.png,0028_std.png,0.9926900187483668,0,467,1,0,high,"""bangladesh_1930_page1_img8_std.png"" is a different anatomical view from ""0028_std.png""",2026-03-12
+1930,bangladesh,bangladesh_1930_page1_img9_std.png,0016_std.png,0.9940679224626638,0,472,1,0,high,"""bangladesh_1930_page1_img9_std.png"" is a different anatomical view from ""0016_std.png""",2026-03-12
+1931,bangladesh,bangladesh_1931_page1_img4_std.png,003_std.png,0.993152185,0,452,1,0,high,"""bangladesh_1931_page1_img4_std.png"" is a different anatomical view from ""003_std.png""",2026-03-12
+1931,bangladesh,bangladesh_1931_page1_img5_std.png,006_std.png,0.995125011,2,459,1,0,high,"""bangladesh_1931_page1_img5_std.png"" is a different anatomical view from ""006_std.png""",2026-03-12
+1931,bangladesh,bangladesh_1931_page1_img6_std.png,0019_std.png,0.993497906,0,460,1,0,high,"""bangladesh_1931_page1_img6_std.png"" is a different anatomical view from ""0019_std.png""",2026-03-12
+1931,bangladesh,bangladesh_1931_page1_img7_std.png,0021_std.png,0.9933825146333096,2,456,1,0,high,"""bangladesh_1931_page1_img7_std.png"" is a different anatomical view from ""0021_std.png""",2026-03-12
+1931,bangladesh,bangladesh_1931_page1_img8_std.png,0024_std.png,0.9932475807629996,2,477,1,0,high,"""bangladesh_1931_page1_img8_std.png"" is a different anatomical view from ""0024_std.png""",2026-03-12
+217,labaid,labaid_217_page1_img4_std.png,001_std.png,0.9984085783132652,0,473,1,0,high,"""001_std.png"" is the face image of patient",2026-03-12
+217,labaid,labaid_217_page1_img5_std.png,002_std.png,0.998084245,0,472,1,0,high,"""labaid_217_page1_img5_std.png"" is a different anatomical view from ""002_std.png""",2026-03-12
+217,labaid,labaid_217_page1_img6_std.png,004_std.png,0.9983156361439264,0,477,1,0,high,"""labaid_217_page1_img6_std.png"" is a different anatomical view from ""004_std.png""",2026-03-12
+217,labaid,labaid_217_page1_img7_std.png,007_std.png,0.997963477,2,466,1,0,high,"""labaid_217_page1_img7_std.png"" is a different anatomical view from ""007_std.png""",2026-03-12
+217,labaid,labaid_217_page1_img8_std.png,0021_std.png,0.997995133,2,478,1,0,high,"""labaid_217_page1_img8_std.png"" is a different anatomical view from ""0021_std.png""",2026-03-12
+217,labaid,labaid_217_page1_img9_std.png,0010_std.png,0.9984500197450544,0,476,1,0,high,"""labaid_217_page1_img9_std.png"" is a different anatomical view from ""0010_std.png""",2026-03-12
+218,labaid,labaid_218_page1_img4_std.png,002_std.png,0.996287502,0,477,1,0,high,"""labaid_218_page1_img4_std.png"" is a patient's face image",2026-03-12
+218,labaid,labaid_218_page1_img5_std.png,009_std.png,0.9977045580054344,0,472,1,0,medium,"""labaid_218_page1_img5_std.png"" is a somewhat similar anatomical view but different timestamp as ""009_std.png""",2026-03-12
+218,labaid,labaid_218_page1_img6_std.png,008_std.png,0.996858022,2,474,1,0,high,"""labaid_218_page1_img6_std.png"" is a different anatomical view from ""008_std.png""",2026-03-12
+218,labaid,labaid_218_page1_img7_std.png,0010_std.png,0.9980653419600924,0,470,1,0,high,"""labaid_218_page1_img7_std.png"" is a different anatomical view from ""0010_std.png""",2026-03-12
+218,labaid,labaid_218_page1_img8_std.png,004_std.png,0.9974904555696342,0,477,1,0,high,"""labaid_218_page1_img8_std.png"" is a different anatomical view from ""004_std.png""",2026-03-12
+219,labaid,labaid_219_page1_img4_std.png,001_std.png,0.9974977055269564,2,477,1,0,high,"""labaid_219_page1_img4_std.png"" and “001_std.png“ are patient's face images",2026-03-13
+219,labaid,labaid_219_page1_img5_std.png,0024_std.png,0.9981072996466056,2,471,1,0,high,"""labaid_219_page1_img5_std.png"" is a different anatomical view from ""0024_std.png""",2026-03-13
+219,labaid,labaid_219_page1_img6_std.png,004_std.png,0.9971125528359944,0,467,1,0,high,"""labaid_219_page1_img6_std.png"" is a different anatomical view from ""004_std.png""",2026-03-13
+219,labaid,labaid_219_page1_img7_std.png,0011_std.png,0.997559098,0,466,1,0,high,"""labaid_219_page1_img7_std.png"" is a different anatomical view from ""0011_std.png""",2026-03-13
+219,labaid,labaid_219_page1_img8_std.png,0012_std.png,0.9967905228182552,0,467,1,0,high,"""labaid_219_page1_img8_std.png"" is a different anatomical view from ""0012_std.png""",2026-03-13
+219,labaid,labaid_219_page1_img9_std.png,0022_std.png,0.9970559118570828,2,470,1,0,high,"""labaid_219_page1_img9_std.png"" is a different anatomical view from ""0022_std.png""",2026-03-13
+220,labaid,labaid_220_page1_img4_std.png,003_std.png,0.9980587142299112,0,485,1,0,high,"""labaid_220_page1_img4_std.png"" is patient's face image",2026-03-13
+220,labaid,labaid_220_page1_img5_std.png,005_std.png,0.9982852822667788,0,475,1,0,high,"""labaid_220_page1_img5_std.png"" is a different anatomical view from ""005_std.png""",2026-03-13
+220,labaid,labaid_220_page1_img6_std.png,0021_std.png,0.996776813,0,473,1,0,high,"""labaid_220_page1_img6_std.png"" is a different anatomical view from ""0021_std.png""",2026-03-13
+220,labaid,labaid_220_page1_img7_std.png,0020_std.png,0.9966800745871272,0,467,1,0,high,"""labaid_220_page1_img7_std.png"" is a different anatomical view from ""0020_std.png""",2026-03-13
+220,labaid,labaid_220_page1_img8_std.png,0012_std.png,0.9966664217596474,2,476,1,0,high,"""labaid_220_page1_img8_std.png"" is a different anatomical view from ""0012_std.png""",2026-03-13
+220,labaid,labaid_220_page1_img9_std.png,0019_std.png,0.9964620699520104,0,465,1,0,high,"""labaid_220_page1_img9_std.png"" is a different anatomical view from ""0019_std.png""",2026-03-13
+223,labaid,labaid_223_page1_img3_std.png,006_std.png,0.996532548,0,474,1,0,high,"""labaid_220_page1_img3_std.png"" is a different anatomical view from ""006_std.png""",2026-03-13
+223,labaid,labaid_223_page1_img4_std.png,008_std.png,0.9974744278690444,2,471,1,0,high,"""labaid_220_page1_img4_std.png"" is a different anatomical view from ""008_std.png""",2026-03-13
+223,labaid,labaid_223_page1_img5_std.png,004_std.png,0.9979454351184708,0,472,1,0,high,"""labaid_220_page1_img5_std.png"" is a different anatomical view from ""004_std.png""",2026-03-13
+223,labaid,labaid_223_page1_img6_std.png,001_std.png,0.998486352,2,487,1,0,high,"Both ""labaid_223_page1_img6_std.png"" and ""0011_std.png"" are patient's facial images.",2026-03-13
+224,labaid,labaid_224_page1_img4_std.png,0068_std.png,0.9959450149225664,0,464,1,1,high,same image,2026-03-13
+224,labaid,labaid_224_page1_img5_std.png,0066_std.png,0.99541154,0,460,1,1,high,same image,2026-03-13
+224,labaid,labaid_224_page1_img6_std.png,0064_std.png,0.9951363553053256,0,460,1,1,high,same image,2026-03-13
+224,labaid,labaid_224_page1_img7_std.png,0054_std.png,0.9952259901902032,0,456,1,1,high,same image,2026-03-13
+224,labaid,labaid_224_page1_img8_std.png,0031_std.png,0.9953939138274108,2,466,1,0,high,"""labaid_224_page1_img8_std.png"" is a different anatomical view from ""0031_std.png""",2026-03-13
+224,labaid,labaid_224_page1_img9_std.png,0045_std.png,0.994217831,2,466,1,1,high,same image,2026-03-13
+225,labaid,labaid_225_page1_img3_std.png,0027_std.png,0.9987395731170317,0,475,1,0,high,"""labaid_225_page1_img3_std.png"" is a different anatomical view from ""0027_std.png""",2026-03-13
+225,labaid,labaid_225_page1_img4_std.png,0010_std.png,0.9970909906293992,0,470,1,0,high,"""labaid_225_page1_img4_std.png"" is a different anatomical view from ""0010_std.png""",2026-03-13
+225,labaid,labaid_225_page1_img5_std.png,0013_std.png,0.997836339,2,479,1,0,high,"""labaid_225_page1_img5_std.png"" is a different anatomical view from ""0013_std.png""",2026-03-13
+225,labaid,labaid_225_page1_img6_std.png,004_std.png,0.997920703,0,479,1,0,high,"""labaid_225_page1_img6_std.png"" is a different anatomical view from ""004_std.png""",2026-03-13
+226,labaid,labaid_226_page1_img4_std.png,001_std.png,0.997499147,0,477,1,0,high,"Both ""labaid_226_page1_img4_std.png"" and ""001_std.png"" are patient's facial images.",2026-03-13
+226,labaid,labaid_226_page1_img5_std.png,0012_std.png,0.9967824746740952,0,471,1,0,high,"""labaid_226_page1_img5_std.png"" and ""0012_std.png"" are different anatomical view",2026-03-13
+226,labaid,labaid_226_page1_img6_std.png,0011_std.png,0.9962194696755444,2,466,1,0,high,"""labaid_226_page1_img6_std.png"" and ""0011_std.png"" are different anatomical view",2026-03-13
+226,labaid,labaid_226_page1_img7_std.png,008_std.png,0.9959715305193588,2,477,1,0,high,"""labaid_226_page1_img7_std.png"" and ""008_std.png"" are different anatomical view",2026-03-13
+226,labaid,labaid_226_page1_img8_std.png,009_std.png,0.9952348441086034,0,462,1,0,high,"""labaid_226_page1_img8_std.png"" and ""009_std.png"" are different anatomical view",2026-03-13
+226,labaid,labaid_226_page1_img9_std.png,007_std.png,0.9964416359816924,0,471,1,0,high,"""labaid_226_page1_img9_std.png"" and ""007_std.png"" are different anatomical view",2026-03-13
+227,labaid,labaid_227_page1_img4_std.png,002_std.png,0.9968376056758432,0,469,1,0,high,"""labaid_227_page1_img4_std.png"" is patient's face image",2026-03-13
+227,labaid,labaid_227_page1_img5_std.png,006_std.png,0.9964241711389574,0,474,1,0,high,"""labaid_227_page1_img5_std.png"" and ""006_std.png"" are different anatomical view",2026-03-13
+227,labaid,labaid_227_page1_img6_std.png,0018_std.png,0.9970482494823462,0,463,1,0,high,"""labaid_227_page1_img6_std.png"" and ""0018_std.png"" are different anatomical view",2026-03-13
+227,labaid,labaid_227_page1_img7_std.png,008_std.png,0.9964121749419914,2,466,1,0,high,"""labaid_227_page1_img7_std.png"" and ""008_std.png"" are different anatomical view",2026-03-13
+227,labaid,labaid_227_page1_img8_std.png,0021_std.png,0.9966554732736628,0,473,1,0,high,"""labaid_227_page1_img8_std.png"" and ""0021_std.png"" are different anatomical view",2026-03-13
+229,labaid,labaid_229_page1_img3_std.png,0011_std.png,0.9987707287341744,0,469,1,0,high,"""labaid_229_page1_img3_std.png"" and ""0011_std.png"" are different anatomical view",2026-03-13
+229,labaid,labaid_229_page1_img4_std.png,009_std.png,0.9989069545072836,0,467,1,0,high,"""labaid_229_page1_img4_std.png"" and ""009_std.png"" are different anatomical view",2026-03-13
+230,labaid,labaid_230_page1_img4_std.png,004_std.png,0.995750388,0,475,1,0,high,"""labaid_230_page1_img4_std.png"" is patient face",2026-03-13
+230,labaid,labaid_230_page1_img6_std.png,007_std.png,0.9954585791845564,0,462,1,0,high,"""labaid_230_page1_img6_std.png"" and ""007_std.png"" are different anatomical view",2026-03-13
+231,labaid,labaid_231_page1_img4_std.png,002_std.png,0.9958308565857764,2,471,1,0,high,"""labaid_231_page1_img4_std.png"" and ""002_std.png"" are different anatomical view",2026-03-13
+231,labaid,labaid_231_page1_img5_std.png,0026_std.png,0.9964241696900384,0,478,1,1,high,"""labaid_231_page1_img5_std.png"" and ""0026_std.png"" are the same image",2026-03-13
+231,labaid,labaid_231_page1_img6_std.png,0024_std.png,0.9962269484512772,0,464,1,0,high,"""labaid_231_page1_img6_std.png"" and ""0024_std.png"" are the same image",2026-03-13
+231,labaid,labaid_231_page1_img7_std.png,0021_std.png,0.9968349567063336,0,468,1,1,high,"""labaid_231_page1_img7_std.png"" and ""0021_std.png"" are the same image",2026-03-13
+231,labaid,labaid_231_page1_img8_std.png,005_std.png,0.9963226910873718,2,464,1,0,high,"""labaid_231_page1_img8_std.png"" and ""005_std.png"" are different anatomical view",2026-03-13
+231,labaid,labaid_231_page1_img9_std.png,0016_std.png,0.9966462827934875,0,476,1,1,high,"""labaid_231_page1_img9_std.png"" and ""0016_std.png"" are the same image",2026-03-13
+232,labaid,labaid_232_page1_img4_std.png,006_std.png,0.9968836587655728,0,468,1,0,high,"""labaid_232_page1_img4_std.png"" is patient face",2026-03-13
+232,labaid,labaid_232_page1_img5_std.png,008_std.png,0.9975160356054346,0,473,1,0,high,"""labaid_232_page1_img5_std.png"" and ""008_std.png"" are different anatomical view",2026-03-13
+232,labaid,labaid_232_page1_img6_std.png,009_std.png,0.9971167248270184,0,471,1,0,high,"""labaid_232_page1_img6_std.png"" and ""009_std.png"" are different anatomical view",2026-03-13
+232,labaid,labaid_232_page1_img7_std.png,0013_std.png,0.9970742360797066,2,472,1,0,high,"""labaid_232_page1_img7_std.png"" and ""0013_std.png"" are different anatomical view",2026-03-13
+232,labaid,labaid_232_page1_img8_std.png,0014_std.png,0.996417062,0,477,1,0,high,"""labaid_232_page1_img8_std.png"" and ""0014_std.png"" are different anatomical view",2026-03-13
+233,labaid,labaid_233_page1_img3_std.png,008_std.png,0.997081927,2,464,1,0,high,"""labaid_232_page1_img3_std.png"" and ""008_std.png"" are different anatomical view",2026-03-13
+233,labaid,labaid_233_page1_img5_std.png,009_std.png,0.9970310366628192,0,471,1,0,high,"""labaid_232_page1_img5_std.png"" and ""009_std.png"" are different anatomical view",2026-03-13
+233,labaid,labaid_233_page1_img6_std.png,004_std.png,0.9970014115050388,0,475,1,0,high,"""labaid_233_page1_img6_std.png"" and ""004_std.png"" are different anatomical view",2026-03-13
+234,labaid,labaid_234_page1_img4_std.png,004_std.png,0.9973719152258806,2,480,1,0,high,"""labaid_234_page1_img4_std.png"" is patient's face image",2026-03-13
+234,labaid,labaid_234_page1_img5_std.png,0011_std.png,0.9947328610441494,2,474,1,0,high,"""labaid_234_page1_img5_std.png"" and ""0011_std.png"" are different anatomical view",2026-03-13
+234,labaid,labaid_234_page1_img6_std.png,008_std.png,0.9949488709412848,2,471,1,0,high,"""labaid_234_page1_img6_std.png"" and ""008_std.png"" are different anatomical view",2026-03-13
+234,labaid,labaid_234_page1_img7_std.png,0010_std.png,0.9946326,2,461,1,0,high,"""labaid_234_page1_img7_std.png"" and ""0010_std.png"" are different anatomical view",2026-03-13
+234,labaid,labaid_234_page1_img8_std.png,0012_std.png,0.9944934305475778,2,467,1,0,high,"""labaid_234_page1_img8_std.png"" and ""0012_std.png"" are different anatomical view",2026-03-13
+234,labaid,labaid_234_page1_img9_std.png,009_std.png,0.9950119401675892,2,476,1,0,high,"""labaid_234_page1_img9_std.png"" and ""009_std.png"" are different anatomical view",2026-03-13
+236,labaid,labaid_236_page1_img3_std.png,009_std.png,0.9985334686885052,0,481,1,0,high,"""labaid_236_page1_img3_std.png"" and ""009_std.png"" are different anatomical view",2026-03-13
+236,labaid,labaid_236_page1_img4_std.png,008_std.png,0.9965760588109756,2,475,1,0,high,"""labaid_236_page1_img4_std.png"" and ""008_std.png"" are different anatomical view",2026-03-13
+236,labaid,labaid_236_page1_img5_std.png,0012_std.png,0.9972022857085266,0,482,1,0,high,"""labaid_236_page1_img5_std.png"" and ""0012_std.png"" are different anatomical view",2026-03-13
+236,labaid,labaid_236_page1_img6_std.png,003_std.png,0.996299718,0,466,1,0,high,"""labaid_236_page1_img6_std.png"" and ""003_std.png"" are different anatomical view",2026-03-13
+237,labaid,labaid_237_page1_img4_std.png,002_std.png,0.9979485033938214,0,481,1,0,high,"""labaid_237_page1_img4_std.png"" is patient's face",2026-03-13
+237,labaid,labaid_237_page1_img5_std.png,0010_std.png,0.9981425130196996,0,481,1,1,high,"""labaid_237_page1_img5_std.png"" and ""0010_std.png"" are the same image",2026-03-13
+237,labaid,labaid_237_page1_img6_std.png,0013_std.png,0.9977709608508007,0,476,1,1,high,"""labaid_237_page1_img6_std.png"" and ""0013_std.png"" are the same image",2026-03-13
+237,labaid,labaid_237_page1_img7_std.png,005_std.png,0.9983246206452604,0,468,1,0,high,"""labaid_237_page1_img7_std.png"" and ""005_std.png"" are different anatomical view",2026-03-13
+237,labaid,labaid_237_page1_img8_std.png,0012_std.png,0.9974573226908738,2,477,1,1,high,same image,2026-03-13
+238,labaid,labaid_238_page1_img4_std.png,001_std.png,0.9977592339113116,2,470,1,0,high,"""labaid_238_page1_img4_std.png"" and ""001_std.png"" are patient face",2026-03-13
+238,labaid,labaid_238_page1_img5_std.png,007_std.png,0.9967080426699034,0,472,1,0,high,"""labaid_238_page1_img5_std.png"" and ""007_std.png"" are different anatomical view",2026-03-13
+238,labaid,labaid_238_page1_img6_std.png,004_std.png,0.9973082316300892,0,466,1,0,high,"""labaid_238_page1_img6_std.png"" and ""004_std.png"" are different anatomical view",2026-03-13
+238,labaid,labaid_238_page1_img7_std.png,003_std.png,0.9978866126941672,0,475,1,0,high,"""labaid_238_page1_img7_std.png"" and ""003_std.png"" are different anatomical view",2026-03-13
+238,labaid,labaid_238_page1_img8_std.png,008_std.png,0.9968201297699172,0,469,1,0,high,"""labaid_238_page1_img8_std.png"" and ""008_std.png"" are different anatomical view",2026-03-13
+239,labaid,labaid_239_page1_img4_std.png,005_std.png,0.9981949157055732,0,479,1,0,high,"""labaid_239_page1_img4_std.png"" and ""005_std.png"" are different anatomical view",2026-03-13
+239,labaid,labaid_239_page1_img5_std.png,004_std.png,0.9959797097778714,0,474,1,0,high,"""labaid_239_page1_img5_std.png"" and ""004_std.png"" are different anatomical view",2026-03-13
+239,labaid,labaid_239_page1_img6_std.png,001_std.png,0.9979909522316928,2,464,1,0,high,"""001_std.png"" is patient's face image",2026-03-13
+239,labaid,labaid_239_page1_img7_std.png,006_std.png,0.9981949973795168,2,473,1,0,high,"""labaid_239_page1_img7_std.png"" and ""006_std.png"" are different anatomical view",2026-03-13
+239,labaid,labaid_239_page1_img8_std.png,002_std.png,0.997689012,2,474,1,0,high,"""labaid_239_page1_img8_std.png"" and ""002_std.png"" are different anatomical view",2026-03-13
+241,labaid,labaid_241_page1_img4_std.png,001_std.png,0.9969868237059566,0,481,1,1,high,"""labaid_241_page1_img4_std.png"" and ""001_std.png"" are same patient's face",2026-03-13
+241,labaid,labaid_241_page1_img5_std.png,009_std.png,0.9966246661946572,0,470,1,1,high,"""labaid_241_page1_img5_std.png"" and ""009_std.png"" are the same anatomical view and image",2026-03-13
+241,labaid,labaid_241_page1_img6_std.png,008_std.png,0.9972008559253694,0,470,1,1,high,"""labaid_241_page1_img6_std.png"" and ""008_std.png"" are the same anatomical view and image",2026-03-13
+241,labaid,labaid_241_page1_img7_std.png,003_std.png,0.99715171,0,463,1,1,high,"""labaid_241_page1_img7_std.png"" and ""003_std.png"" are the same anatomical view and image",2026-03-13
+241,labaid,labaid_241_page1_img8_std.png,005_std.png,0.9974214574636332,2,469,1,1,high,"""labaid_241_page1_img8_std.png"" and ""005_std.png"" are the same anatomical view and image",2026-03-13
+241,labaid,labaid_241_page1_img9_std.png,002_std.png,0.9968411394847152,0,459,1,1,high,"""labaid_241_page1_img9_std.png"" and ""002_std.png"" are the same anatomical view and image",2026-03-13

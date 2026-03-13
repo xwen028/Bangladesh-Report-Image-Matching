@@ -1,0 +1,61 @@
+{
+  "version": "1.0",
+  "freeze_date": "2026-03-09",
+  "labeler": ".",
+  "dataset_info": {
+    "total_pairs": 250,
+    "total_positives": 12,
+    "total_negatives": 238,
+    "prevalence": 0.048
+  },
+  "validation_patients": {
+    "bangladesh": [
+      1698,
+      1754,
+      1876,
+      1943,
+      2042,
+      2049,
+      2150,
+      2207,
+      2303,
+      2352,
+      2380,
+      2403,
+      2495,
+      2637,
+      2668,
+      2680,
+      2703,
+      2936,
+      2943,
+      3007
+    ],
+    "labaid": [
+      228,
+      247,
+      270,
+      281,
+      285,
+      288,
+      331,
+      449,
+      529,
+      593
+    ]
+  },
+  "thresholds_validated": {
+    "ssim": 0.992,
+    "phash": 3.0,
+    "orb": 450.0
+  },
+  "performance_metrics": {
+    "precision": 1.0,
+    "recall": 0.583,
+    "f1": 0.737,
+    "tp": 7,
+    "fp": 0,
+    "tn": 238,
+    "fn": 5
+  }
+}

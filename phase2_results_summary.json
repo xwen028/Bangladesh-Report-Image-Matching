@@ -1,0 +1,35 @@
+{
+  "phase": 2,
+  "analysis_date": "2026-03-13T07:26:48.454520",
+  "total_predicted_matches": 237,
+  "reviewed_matches": 237,
+  "confirmed_matches": 20,
+  "false_positives": 217,
+  "precision": 0.08438818565400844,
+  "precision_ci_lower": 0.05529104393994907,
+  "precision_ci_upper": 0.12674347385183185,
+  "target_precision": 0.95,
+  "decision": "RECALIBRATE",
+  "confidence_distribution": {
+    "high": 233,
+    "medium": 4
+  },
+  "patients_processed": 80,
+  "patients_with_matches": 6,
+  "avg_predicted_per_patient": 2.9625,
+  "avg_confirmed_per_patient": 0.25,
+  "dataset_breakdown": {
+    "bangladesh": {
+      "predicted": 140,
+      "confirmed": 3,
+      "false_positives": 137,
+      "precision": 0.02142857142857143
+    },
+    "labaid": {
+      "predicted": 97,
+      "confirmed": 17,
+      "false_positives": 80,
+      "precision": 0.17525773195876287
+    }
+  }
+}
