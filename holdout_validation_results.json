@@ -1,0 +1,41 @@
+{
+  "thresholds": {
+    "ssim": 0.992,
+    "phash": 3.0,
+    "orb": 450.0
+  },
+  "data_split": {
+    "train_total": 199,
+    "train_positives": 9,
+    "test_total": 51,
+    "test_positives": 3
+  },
+  "training_performance": {
+    "precision": 1.0,
+    "recall": 0.556,
+    "tp": 5,
+    "fp": 0
+  },
+  "test_performance_unbiased": {
+    "precision": 1.0,
+    "recall": 0.667,
+    "f1": 0.8,
+    "tp": 2,
+    "fp": 0,
+    "tn": 48,
+    "fn": 1,
+    "precision_ci": [
+      0.342,
+      1.0
+    ],
+    "recall_ci": [
+      0.208,
+      0.939
+    ]
+  },
+  "statistical_issues": {
+    "precision_ci_lower_bound": 0.342,
+    "meets_95_percent_requirement": false,
+    "reason": "Only 2 true positives in test set - insufficient for stable estimate"
+  }
+}
