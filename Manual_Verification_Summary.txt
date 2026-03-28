@@ -1,0 +1,36 @@
+Manual Verification Summary
+Bangladesh Report-Image Matching Ground Truth Construction
+================================================================================
+Total Candidates Reviewed: 204
+
+================================================================================
+MATCH / NO-MATCH COUNTS
+Confirmed Matches: 181 (88.7%)
+No Matches: 23 (11.3%)
+
+Match Distribution by Dataset:
+  Bangladesh: 138 matches / 159 candidates (86.8%)
+  Labaid: 43 matches / 45 candidates (95.6%)
+
+================================================================================
+CONFIDENCE BREAKDOWN
+
+Overall Confidence Distribution:
+  High: 199 (97.5%)
+  Medium: 5 (2.5%)
+
+Confidence by Decision Type:
+Matches (181 total):
+  High: 180 (99.4%)
+  Medium: 1 (0.6%)
+No Matches (23 total):
+  High: 19 (82.6%)
+  Medium: 4 (17.4%)
+
+================================================================================
+UNRESOLVED CASES
+
+Medium Confidence Cases: 5
+Low Confidence Cases: 0
+
+All cases have been decided (match or no-match).

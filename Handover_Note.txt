@@ -1,0 +1,144 @@
+Handover Note
+Bangladesh Report-Image Matching Manual Verification - COMPLETED
+
+================================================================================
+Task Completion Status
+Step 1: Candidate Generation
+Step 2: Manual Verification
+Step 3: Deliverables Generation
+
+================================================================================
+Final Files and Deliverables
+
+  candidate_pairs_revised.csv (204 rows, fully annotated)
+    Contains: Patient_ID, Dataset, PDF_Image, BMP_Image, similarity metrics
+              (SSIM, pHash, ORB, Composite Score), match_label (1=match, 
+              0=no match), confidence (high/medium/low), notes
+
+    This is the master ground-truth dataset ready for model training and
+    evaluation.
+
+
+  Manual_Verification_Summary.txt
+    - Match/no-match counts overall and by dataset
+    - Confidence breakdown overall and by decision type
+    - Unresolved cases (medium/low confidence annotations)
+
+  Patients_No_Match.txt
+    - Complete list of 3 patients without verified matches
+    - Includes patient ID, dataset, and number of candidates reviewed
+    - Interpretation notes on why zero matches is expected
+
+  Patient_Match_Summary.csv
+    - Per-patient statistics: Patient_ID, Dataset, Total_Candidates, 
+      Match_Count, Has_Match (boolean)
+    - Enables quick identification of patient-level coverage
+
+Methodology Documentation:
+
+  Annotation_Protocol.txt
+    - Match definition and criteria
+    - Confidence scoring scheme
+    - Ambiguous case handling procedures
+    - 5 annotated examples demonstrating criteria
+
+  patient_candidate_stats.csv
+    - Candidate generation statistics per patient
+    - Shows before/after temporal filtering counts
+
+  temporal_filtering_stats.csv
+    - Temporal filtering impact (875 → 204 pairs, -76.7%)
+    - Per-patient breakdown of filtering effect
+
+================================================================================
+Key Results
+
+Verified Matches: 181 / 204 (88.7%)
+  ● Bangladesh: 138 / 159 (86.8%)
+  ● Labaid: 43 / 45 (95.6%)
+
+Patient Coverage:
+  ● Patients with at least one match: 97 / 100 (97.0%)
+  ● Patients with zero matches: 3 / 100 (3.0%)
+
+Annotation Quality:
+  ● High confidence: 199 (97.5%)
+  ● Medium confidence: 5 (2.5%)
+  ● Low confidence: 0 (0.0%)
+
+Quality Metrics (Confirmed Matches Only):
+  ● Average Composite Score: 0.940 ± 0.056
+  ● Average SSIM: 0.978 ± 0.042
+  ● Score range: 0.393 - 0.990
+
+================================================================================
+Dataset Characteristics
+
+Match Prevalence: 88.7%
+
+  This high match rate (88.7%) reflects the quality of 
+  the candidate generation approach:
+    ● Composite similarity scoring (SSIM 60%, pHash 20%, ORB 20%)
+    ● 75th percentile quality threshold
+    ● Temporal filtering (±5 frames) to remove near-duplicates
+
+  The candidates presented for manual verification were pre-filtered to be
+  high-quality, which is why the match rate is much higher than the raw
+  pairwise comparison space would suggest.
+
+Temporal Filtering Impact:
+  ● Original candidates: 875 pairs
+  ● After temporal filtering: 204 pairs (-76.7%)
+  ● Temporal window: ±5 frames (~0.4 seconds at 25-30 fps)
+  ● Result: Selected frames are temporally diverse, not sequential duplicates.
+
+Candidate Quality:
+  ● All candidates exceeded 75th percentile composite similarity threshold
+  ● Median composite score: 0.952
+  ● This pre-filtering ensured manual review time was focused on genuinely
+    promising candidate pairs.
+
+================================================================================
+Match Definition and Criteria
+
+A pair was annotated as MATCH (1) if and only if:
+  ● Exact same anatomical frame
+  ● Same viewing angle
+  ● Same visible structures (glottis, vocal folds, arytenoids)
+  ● Same phase of respiration/phonation
+
+A pair was annotated as NO MATCH (0) if:
+  ● Different anatomical views or structures
+  ● Different viewing angles (even if same general region)
+  ● Sequential frames (even 0.1 seconds apart with visible movement)
+  ● Different respiratory/phonation phases (open vs closed vocal folds)
+
+See Annotation_Protocol.docx for complete criteria and examples.
+
+================================================================================
+Confidence Interpretation
+
+High Confidence (97.5% of annotations):
+  ● Decision immediately obvious, no ambiguity.
+  ● Expected >95% inter-annotator agreement.
+  ● Anatomical landmarks clearly align OR clearly differ.
+
+Medium Confidence (2.5% of annotations):
+  ● Minor uncertainty (e.g., image quality, very similar frames)
+  ● Decision is defensible but not certain.
+  ● Expected 80-90% inter-annotator agreement.
+
+Low Confidence (0.0% of annotations):
+  ● Significant uncertainty, could argue either way.
+  ● Poor image quality or genuinely ambiguous cases.
+  ● Expected <80% inter-annotator agreement.
+  ● Default action: marked as NO MATCH when uncertain.
+
+All 204 pairs have been decided (match or no-match).
+
+================================================================================
+Usage Notes For Model Training
+
+This annotated dataset is ready for:
+1. Training Supervised Matching Models
+2. Establishing Baseline Human Performance

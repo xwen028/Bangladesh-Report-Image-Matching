@@ -1,0 +1,24 @@
+================================================================================
+Patients with No Verified Match
+
+Total Patients: 100
+Patients with at least one match: 97 (97.0%)
+Patients with no verified match: 3 (3.0%)
+
+================================================================================
+List of Patients Without Verified Matches
+Patient 1821 (bangladesh): 2 candidates reviewed, 0 matches found.
+Patient 1866 (bangladesh): 2 candidates reviewed, 0 matches found.
+Patient 1916 (bangladesh): 3 candidates reviewed, 0 matches found.
+
+================================================================================
+Interpretation
+
+Patients without verified matches represent cases where:
+  ● No PDF report image precisely matched any extracted video frame.
+  ● Sequential or near-duplicate frames were filtered out during temporal filtering.
+  ● Image quality or viewing angle differences prevented exact matching.
+
+These cases do not necessarily indicate missing data, but rather the 
+stringent criteria applied for "exact frame" matching in this ground truth
+construction process.
