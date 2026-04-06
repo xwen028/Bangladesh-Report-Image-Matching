@@ -1,0 +1,44 @@
+Manual Verification Summary
+Bangladesh Report-Image Matching Ground Truth Construction
+================================================================================
+
+Total Candidates Reviewed: 204
+
+CORRECTION APPLIED:
+  - Annotation corrected for protocol consistency (Row 199, Patient 1695).
+  - Changed from MATCH to NO MATCH (notes indicated "different timestamp").
+  - Protocol enforcement: EXACT same frame required for MATCH label.
+
+
+MATCH / NO-MATCH COUNTS
+================================================================================
+
+Confirmed Matches: 180 (88.2%)
+No Matches: 24 (11.8%)
+
+Match Distribution by Dataset:
+  Bangladesh: 137 matches / 159 candidates (86.2%)
+  Labaid: 43 matches / 45 candidates (95.6%)
+
+
+CONFIDENCE BREAKDOWN
+================================================================================
+
+Overall Confidence Distribution:
+  High: 200 (98.0%)
+  Medium: 4 (2.0%)
+
+Confidence by Decision Type:
+
+Matches (180 total):
+  High: 180 (100.0%)
+
+No Matches (24 total):
+  High: 20 (83.3%)
+  Medium: 4 (16.7%)
+
+All cases have been decided (match or no-match).
+
+PROTOCOL ENFORCEMENT:
+  - Match (1) = EXACT same frame only
+  - Any temporal difference or uncertainty → NO MATCH (0)

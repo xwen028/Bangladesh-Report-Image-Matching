@@ -1,0 +1,137 @@
+Handover Note
+Bangladesh Report-Image Matching Manual Verification
+================================================================================
+
+Correction History
+================================================================================
+
+Reason: Protocol consistency check
+
+Corrections Applied:
+  - Annotation corrected (Row 199, Patient 1695, Bangladesh)
+  - Changed from MATCH (1) to NO MATCH (0)
+  - Issue: Notes indicated "may be different timestamp"
+  - Protocol: EXACT same frame required; any temporal difference → NO MATCH
+
+Impact on Results:
+  - Matches: 181 → 180 (-1)
+  - No matches: 23 → 24 (+1)
+  - High confidence: 199 → 200 (+1, correction was clear decision)
+  - Medium confidence: 5 → 4 (-1)
+
+Task Completion Status
+================================================================================
+Step 1: Candidate Generation - 204 pairs, 100% patient coverage
+Step 2: Manual Verification - 204/204 pairs annotated
+Step 3: Protocol Consistency Check - 1 correction applied
+Step 4: Deliverables Generation
+
+Files
+================================================================================
+
+Primary Deliverable:
+
+  candidate_pairs_revised.csv (204 rows, fully annotated and corrected)
+    Contains: Patient_ID, Dataset, PDF_Image, BMP_Image, similarity metrics
+              (SSIM, pHash, ORB, Composite_Score), match_label (1=match, 
+              0=no match), confidence (high/medium/low), notes, review_date,
+              reviewer name
+
+    Match Definition (Strict): EXACT same anatomical frame + same viewing 
+    angle + same phase + same timestamp. Any doubt → NO MATCH.
+
+
+Summary Documents:
+
+  Manual_Verification_Summary.txt
+    - Match/no-match counts overall and by dataset
+    - Confidence breakdown overall and by decision type
+    - Correction history note
+
+  Patients_No_Match.txt
+    - Complete list of 3 patients without verified matches
+    - Includes patient ID, dataset, and number of candidates reviewed
+    - Interpretation notes on stringent matching criteria
+
+  Patient_Match_Summary.csv
+    - Per-patient statistics: Patient_ID, Dataset, Total_Candidates, 
+      Match_Count, Has_Match (boolean)
+    - Quick identification of patient-level coverage
+
+
+Methodology Documentation:
+
+  annotation protocol.docx
+    - Match definition and criteria
+    - Confidence scoring scheme (high/medium/low)
+    - Ambiguous case handling procedures (5 scenarios)
+    - 5 annotated examples demonstrating criteria
+
+  patient_candidate_stats.csv
+    - Candidate generation statistics per patient
+    - Shows before/after temporal filtering counts
+
+  temporal_filtering_stats.csv
+    - Temporal filtering impact
+    - Per-patient breakdown of filtering effect
+
+Image Archive:
+
+  manual_review_images/
+    - Complete visual archive of all 204 reviewed candidate pairs
+    - Patient folders with side-by-side PDF/BMP images
+
+
+KEY RESULTS
+================================================================================
+
+Verified Matches: 180 / 204 (88.2%)
+  - Bangladesh: 137 / 159 (86.2%)
+  - Labaid: 43 / 45 (95.6%)
+
+Patient Coverage:
+  - Patients with at least one match: 97 / 100 (97.0%)
+  - Patients with zero matches: 3 / 100 (3.0%)
+
+Annotation Quality:
+  - High confidence: 200 (98.0%)
+  - Medium confidence: 4 (2.0%)
+  - Low confidence: 0 (0.0%)
+
+Quality Metrics (Confirmed Matches Only):
+  - Average Composite Score: 0.943 ± 0.039
+  - Average SSIM: 0.981 ± 0.005
+  - Score range: 0.780 - 0.990
+
+
+Match Definition and Criteria (Strict Protocol)
+================================================================================
+
+A pair was annotated as MATCH (1) if and only if:
+  EXACT same anatomical frame
+  Same viewing angle
+  Same visible structures (glottis, vocal folds, arytenoids)
+  Same phase of respiration/phonation
+  Same timestamp (no temporal difference)
+
+A pair was annotated as NO MATCH (0) if:
+  Different anatomical views or structures
+  Different viewing angles (even if same general region)
+  Sequential frames (even 0.1 seconds apart with visible movement)
+  Different respiratory/phonation phases (open vs closed vocal folds)
+  Any uncertainty about timestamp or temporal alignment
+
+See annotation protocol.docx for complete criteria.
+
+
+Usage Notes for Model Training
+================================================================================
+
+Recommended Data Split:
+  - Stratify by patient (ensure same patient's pairs stay together)
+  - Stratify by dataset (Bangladesh vs Labaid)
+  - Stratify by match_label (maintain class balance)
+
+
+================================================================================
+END OF HANDOVER NOTE
