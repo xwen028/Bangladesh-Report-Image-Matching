@@ -29,7 +29,7 @@ Bangladesh deliverables_v3/               # Full automated processing (807 patie
 │
 ├── Case_Level_Mapping_v2.csv             # Primary case-level mapping (807 cases)
 ├── Complete_Clinical_Metadata_v3.csv     # Standardised clinical attributes (807 patients)
-├── Complete_PDF_Image_Inventory.csv      # Image-level classification (5358 images)
+├── Complete_PDF_Image_Inventory.csv      # Image-level classification (5,358 images)
 └── Processing_Log.csv                    # Per-patient processing status (807 patients)
 ```
 
@@ -46,8 +46,9 @@ This folder contains the complete automated processing outputs for the full Bang
 | Metric | Value |
 |---|---|
 | Total patients processed | 807 |
-| Fully complete (with report_images) | 801 |
-| Incomplete (data gaps) | 6 |
+| Fully complete (`complete`) | 801 |
+| Complete with PDF ID mismatch (`complete_pdf_id_mismatch`) | 4 |
+| Incomplete — data gaps | 2 |
 | Total PDF images extracted | 5,358 |
 | — Anatomical snapshots | 3,429 |
 | — Non-anatomical (headers/logos/borders) | 1,929 |
@@ -61,16 +62,17 @@ Primary case-level mapping document. For each patient it records:
 
 - `patient_id`, `dataset`, `dataset_source` — patient and institution identifiers
 - `pdf_filename` — source PDF report filename
+- `pdf_identity_number` — identity number printed inside the PDF (recorded separately where it differs from `patient_id` due to a typographical error at source)
 - `total_pdf_images`, `total_snapshot_images`, `total_non_anatomical` — image counts
 - `non_anatomical_types` — content types of non-anatomical images (e.g. `report_header; hospital_logo`)
 - `snapshot_image_ids` — IDs of images classified as anatomical snapshots
 - `automated_best_match_frames` — BMP frames selected by composite similarity scoring
 - `avg_best_composite_score` — mean composite score across snapshot images
-- `clinician_designated_frames` — frames recorded in `report_images` field of the source metadata (extracted from PDF reports by a prior PyMuPDF pipeline)
+- `clinician_designated_frames` — frames recorded in the `report_images` field of the source metadata (extracted from PDF reports by a prior PyMuPDF pipeline)
 - `total_clinician_frames` — count of clinician-designated frames
 - `frames_in_both` — overlap count between automated and clinician-designated frames
-- `mapping_status` — `complete`, `pdf_mislabelled_no_clinician_frames`, `no_bmp_pdf_correspondence`, or `pdf_incomplete_no_images`
-- `data_notes` — detailed explanation for incomplete cases
+- `mapping_status` — one of: `complete`, `complete_pdf_id_mismatch`, `no_bmp_pdf_correspondence`, `pdf_incomplete_no_images`
+- `data_notes` — explanation of ID discrepancy or data gap where applicable
 
 #### `Complete_Clinical_Metadata_v3.csv` (807 rows)
 
@@ -78,15 +80,16 @@ Standardised clinical attributes extracted from both source metadata CSVs. All f
 
 - `patient_name`, `visit_date`, `age`, `sex`
 - `instrument`, `procedure`, `indication`, `medication`
-- `report_images` — raw clinician-designated frame list from source metadata
+- `report_images` — BMP frame list corresponding to the PDF report snapshots
+- `pdf_identity_number` — identity number printed inside the PDF (recorded separately where it differs from `patient_id`)
 - `total_clinician_frames`, `total_pdf_images_extracted`, `total_anatomical_snapshots`, `total_non_anatomical`
-- `data_notes` — populated for the 6 incomplete cases
+- `data_notes` — populated where an ID discrepancy or data gap exists
 
 **Formatting standardisation applied by current pipeline:**
 - NICRH's combined `Age/Sex` field split into separate `age` and `sex` columns
 - Age column cleaned to numeric only: suffixes such as `65yer`, `45YEARS`, `80YER` stripped; `00` (unknown) and implausible values set to null
 
-#### `Complete_PDF_Image_Inventory.csv` (5358 rows)
+#### `Complete_PDF_Image_Inventory.csv` (5,358 rows)
 
 Image-level detail for every image extracted from every PDF report. Fully automated.
 
@@ -112,18 +115,16 @@ Per-patient processing record.
 - `patient_id`, `status` (`SUCCESS`, `PARTIAL`, `SKIPPED`, `ERROR`)
 - `source_directory`, `pdf_images`, `bmp_frames`, `processing_time`
 
-### Incomplete Cases (6 patients)
+### Cases With Notes (6 patients)
 
 | Patient ID | Issue | Status |
 |---|---|---|
-| 310 | PDF mislabelled with ID 311; `report_images` not populated | `pdf_mislabelled_no_clinician_frames` |
-| 1821 | PDF mislabelled with ID 2821; `report_images` not populated | `pdf_mislabelled_no_clinician_frames` |
-| 1866 | PDF mislabelled with ID 2866; `report_images` not populated | `pdf_mislabelled_no_clinician_frames` |
-| 1916 | PDF mislabelled with ID 2916; `report_images` not populated | `pdf_mislabelled_no_clinician_frames` |
-| 475 | BMP frames not embedded in PDF; clinician did not designate frames | `no_bmp_pdf_correspondence` |
-| 516 | PDF contains no embedded images | `pdf_incomplete_no_images` |
-
-Automated best-match frames are recorded for patients 310, 1821, 1866, and 1916 but have not been clinician-validated.
+| 310 | PDF identity number is 311 (typographical error at source). Directory ID used as `patient_id`; both IDs recorded. Report images extracted and populated. | `complete_pdf_id_mismatch` |
+| 1821 | PDF identity number is 2821 (typographical error at source). Directory ID used as `patient_id`; both IDs recorded. Report images extracted and populated. | `complete_pdf_id_mismatch` |
+| 1866 | PDF identity number is 2866 (typographical error at source). Directory ID used as `patient_id`; both IDs recorded. Report images extracted and populated. | `complete_pdf_id_mismatch` |
+| 1916 | PDF identity number is 2916 (typographical error at source). Directory ID used as `patient_id`; both IDs recorded. Report images extracted and populated. | `complete_pdf_id_mismatch` |
+| 475 | BMP frames exist but are not embedded inside the PDF report; no frame correspondence possible. | `no_bmp_pdf_correspondence` |
+| 516 | PDF report contains no embedded images; no frame mapping possible. | `pdf_incomplete_no_images` |
 
 ---
 
@@ -284,5 +285,6 @@ All fields across both deliverable folders are the result of automated extractio
 
 - Clinical fields (`patient_name`, `visit_date`, `age`, `sex`, `instrument`, `procedure`, `indication`, `medication`, `report_images`) were parsed from PDF reports by a prior automated PyMuPDF extraction pipeline and stored in the two source metadata CSVs. They were not manually entered.
 - Image classification fields (`is_report_snapshot`, `content_type`) and similarity scores (`best_composite_score`, `best_ssim`, etc.) were computed by the batch processing pipeline.
+- The `pdf_identity_number` field was added during post-processing to document cases where the identity number printed inside a PDF differs from the folder-based `patient_id` due to a typographical error at source. The folder-based `patient_id` is used as the canonical identifier throughout.
 - The manual annotation ground truth (`candidate_pairs_REVISED.csv`) is the only file in this repository containing human-labelled data.
 
